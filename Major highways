@@ -1,0 +1,12 @@
+[out:json][timeout:90];
+// Define Kenya area
+area["name"="Kenya"]->.searchArea;
+
+// Fetch major highways by reference
+(
+  way["ref"="A2"](area.searchArea);
+  way["ref"="A3"](area.searchArea);
+);
+out body;
+>;
+out skel qt;
