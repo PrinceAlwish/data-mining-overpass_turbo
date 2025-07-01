@@ -1,0 +1,5 @@
+[out:json][timeout:25];
+(
+  way["highway"~"footway|track|path|bridleway"]({{bbox}});
+);
+out geom;
