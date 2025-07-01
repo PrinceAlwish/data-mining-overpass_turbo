@@ -1,0 +1,7 @@
+[out:json][timeout:25];
+(
+  node["highway"="bus_stop"]({{bbox}});
+  way["highway"="bus_stop"]({{bbox}});
+  relation["highway"="bus_stop"]({{bbox}});
+);
+out geom;
