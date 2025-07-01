@@ -1,0 +1,7 @@
+[out:json][timeout:25];
+(
+  node["amenity"="post_office"]({{bbox}});
+  way["amenity"="post_office"]({{bbox}});
+  relation["amenity"="post_office"]({{bbox}});
+);
+out geom;
