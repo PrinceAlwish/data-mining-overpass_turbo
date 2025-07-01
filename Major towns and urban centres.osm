@@ -1,0 +1,11 @@
+[out:json][timeout:90];
+area["name"="Kenya"]->.searchArea;
+
+(
+  node["place"="city"](area.searchArea);
+  node["place"="town"](area.searchArea);
+  node["place"="suburb"](area.searchArea);
+);
+out body;
+>;
+out skel qt;
