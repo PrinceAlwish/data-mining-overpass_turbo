@@ -1,0 +1,11 @@
+[out:json][timeout:90];
+area["name"="Kenya"]->.searchArea;
+
+(
+  way["highway"="primary"](area.searchArea);
+  way["highway"="secondary"](area.searchArea);
+);
+out body;
+>;
+out skel qt;
+
