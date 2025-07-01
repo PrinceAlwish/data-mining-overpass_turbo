@@ -1,0 +1,7 @@
+[out:json][timeout:25];
+(
+  way["landuse"="reservoir"]({{bbox}});
+  way["man_made"="reservoir_covered"]({{bbox}});
+  way["waterway"="retention_basin"]({{bbox}});
+);
+out geom;
