@@ -1,0 +1,6 @@
+[out:json][timeout:25];
+(
+  way["natural"="wetland"]({{bbox}});
+  relation["natural"="wetland"]({{bbox}});
+);
+out geom;
