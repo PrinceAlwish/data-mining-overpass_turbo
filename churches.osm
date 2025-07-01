@@ -1,0 +1,7 @@
+[out:json][timeout:25];
+(
+  node["religion"="christian"]["amenity"="place_of_worship"]({{bbox}});
+  way["religion"="christian"]["amenity"="place_of_worship"]({{bbox}});
+  relation["religion"="christian"]["amenity"="place_of_worship"]({{bbox}});
+);
+out geom;
