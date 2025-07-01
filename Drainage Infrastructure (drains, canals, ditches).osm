@@ -1,0 +1,7 @@
+[out:json][timeout:25];
+(
+  way["man_made"="ditch"]({{bbox}});
+  way["waterway"="drain"]({{bbox}});
+  way["waterway"="canal"]({{bbox}});
+);
+out geom;
