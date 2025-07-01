@@ -1,0 +1,7 @@
+[out:json][timeout:25];
+(
+  node["amenity"~"drinking_water|water_point"]({{bbox}});
+  node["man_made"="water_tap"]({{bbox}});
+  node["natural"="spring"]({{bbox}});
+);
+out geom;
