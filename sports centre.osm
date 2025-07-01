@@ -1,0 +1,7 @@
+[out:json][timeout:25];
+(
+  node["leisure"="sports_centre"]({{bbox}});
+  way["leisure"="sports_centre"]({{bbox}});
+  relation["leisure"="sports_centre"]({{bbox}});
+);
+out geom;
