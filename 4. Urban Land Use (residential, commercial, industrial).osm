@@ -1,0 +1,7 @@
+[out:json][timeout:25];
+(
+  way["landuse"="residential"]({{bbox}});
+  way["landuse"="commercial"]({{bbox}});
+  way["landuse"="industrial"]({{bbox}});
+);
+out geom;
