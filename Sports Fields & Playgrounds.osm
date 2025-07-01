@@ -1,0 +1,6 @@
+[out:json][timeout:25];
+(
+  way["leisure"="pitch"]({{bbox}});
+  way["leisure"="playground"]({{bbox}});
+);
+out geom;
