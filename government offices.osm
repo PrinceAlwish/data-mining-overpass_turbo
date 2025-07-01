@@ -1,0 +1,7 @@
+[out:json][timeout:25];
+(
+  node["office"="government"]({{bbox}});
+  way["office"="government"]({{bbox}});
+  relation["office"="government"]({{bbox}});
+);
+out geom;
