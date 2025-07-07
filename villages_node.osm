@@ -1,0 +1,15 @@
+[out:json][timeout:180];
+// Define Kenya by its administrative boundary
+area["ISO3166-1"="KE"][admin_level=2];
+
+// Get all nodes, ways, and relations tagged as villages within Kenya
+(
+  node["place"="village"](area);
+  way["place"="village"](area);
+  relation["place"="village"](area);
+);
+
+// Output results with geometry
+out body;
+>;
+out skel qt;
