@@ -1,0 +1,7 @@
+[out:json][timeout:60];
+
+(
+  way["highway"]({{bbox}});
+);
+
+out body geom;
